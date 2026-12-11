@@ -7,6 +7,7 @@
 Final-year **B.Tech CSE (AI & Data Science)** at CT University, graduating **2027**.  
 I build backend systems and AI products — then design the interface people actually enjoy using.
 
+[**Portfolio**](https://gurkirat-portfolio-19.vercel.app/)
 </div>
 
 ---
